@@ -1,0 +1,18 @@
+Al ejecutar el comando node server.js, el servidor inicia correctamente.
+
+En la terminal aparece el mensaje:
+
+Servidor ejecutándose en puerto 3000
+
+Al visitar la ruta http://localhost:3000 se muestra:
+
+Servidor activo y funcionando
+
+Al visitar la ruta http://localhost:3000/estado se obtiene:
+
+{
+"estado": "Servidor funcionando",
+"servicio": "API comunitaria"
+}
+
+Esto confirma que el servidor está funcionando correctamente.

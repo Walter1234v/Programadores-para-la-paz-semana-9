@@ -1,0 +1,10 @@
+Las plataformas tecnológicas que utilizan las comunidades deben funcionar de manera estable y segura porque muchas personas dependen de ellas para acceder a información y servicios importantes.
+ Cuando un servidor presenta fallas frecuentes, los usuarios pueden tener dificultades para comunicarse, consultar datos o realizar actividades necesarias.
+ La estabilidad permite que la plataforma esté disponible de forma continua y responda correctamente a las solicitudes.
+ La seguridad es fundamental para proteger la información de los usuarios y evitar accesos no autorizados. 
+Además, ayuda a prevenir la pérdida o alteración de datos importantes.
+ Los registros o logs permiten identificar errores y solucionar problemas con mayor rapidez. 
+El monitoreo constante contribuye a mantener el buen funcionamiento del sistema.
+ Un servidor bien administrado genera confianza entre los usuarios de la comunidad.
+ También mejora la experiencia de uso y facilita el mantenimiento de la plataforma. 
+Por estas razones, la estabilidad y la seguridad son elementos esenciales para cualquier servicio digital comunitario.
